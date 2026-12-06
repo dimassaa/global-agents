@@ -15,6 +15,8 @@ It is opinionated. It is not a universal standard.
 - **Branches:** concurrent implementers use separate branches and worktrees.
 - **Skill names:** the prompt expects `grill-me`, `subagent-orchestration`, and `readme`.
 - **Strict advisor stance:** direct criticism, strict objectivity, TL;DR first, no flattery.
+- **Expert user:** the prompt uses precise terminology, discusses at any level, and skips explaining basics. Soften this if your audience needs more explanation.
+- **Engineering principles:** SOLID, GRASP, LoD, CQS, Fail Fast, and similar principles are included as tools, not dogma.
 - **Records in English:** commit messages, PRs, and written project records are English. The chat reply language is not prescribed; the model follows the user's language.
 
 ## Ready to adopt
